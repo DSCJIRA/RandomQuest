@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RANDOM QUEST</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="logo">RANDOM QUEST</div>
+      <p>친구들과 함께하는 랜덤 미션</p>
+    </header>
+
+    <section id="createSection" class="panel">
+      <h2>새로운 그룹 만들기</h2>
+      <input id="groupName" placeholder="그룹 이름을 입력하세요">
+      <button id="createBtn">그룹 만들기</button>
+    </section>
+
+    <section id="groupSection" class="panel hidden">
+      <h2 id="groupTitle">그룹</h2>
+      <p id="groupCode"></p>
+
+      <button id="shareBtn" class="secondary">초대 링크 복사</button>
+
+      <div class="separator"></div>
+
+      <h2>오늘의 미션</h2>
+      <p class="muted">두 가지 미션 중 하나를 선택하세요.</p>
+
+      <button id="drawBtn">미션 2개 뽑기</button>
+
+      <div id="choices" class="hidden">
+        <button id="choice1" class="mission-card"></button>
+        <button id="choice2" class="mission-card"></button>
+        <p id="countdown" class="muted"></p>
+      </div>
+
+      <p id="message"></p>
+    </section>
+
+    <section id="historySection" class="panel hidden">
+      <h2>확정된 미션</h2>
+      <div id="historyList"></div>
+      <button id="refreshBtn" class="secondary">기록 새로고침</button>
+      <button id="resetBtn" class="danger">
+  그룹 미션 초기화
+</button>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
